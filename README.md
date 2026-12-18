@@ -86,9 +86,9 @@ Refer to the individual folder README files and `docs/execution_steps.md` for co
 
 ## Author
 
-**[Your Name]**
+**[Aditya Warungase]**
 
-Data Engineer | DataOps | AI & Data Science Graduate (2025)
+Data Engineer | DataOps | AI & Data Science Graduate
 
 ## Disclaimer
 
